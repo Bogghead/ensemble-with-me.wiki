@@ -1,19 +1,22 @@
 # Welcome to the ensemble-with-me wiki!
 ## Values
-We value peoples’ privacy above anything else and so keep all personal information private – all the time.
+* Make it easier for people to find others to ensemble with.
+* Never share peoples’ private information without their consent.
 Roadmap
 ## Now
 1. Make it easy for people to find others to ensemble with
-*  Track contact information for each person
-*  Track Experience Level With: Ensemble, TDD, Language, etc.
-*  Tool/Language preferences.
-*  Grant permission to make preferences available to the public or a “network”.
-*  Enable locating of other person by account/username.
+> 1. Track contact information for each person
+> 1. Track Experience Level With: Ensemble, TDD, Language, etc.
+> 1. Tool/Language preferences.
+> 1. Grant permission to make preferences available to the public or a “network”.
+> 1. Enable locating of other person by account/username.
 
 ## Near
-Keep a record of my ensemble experiences
- Track Goals and the Contacts who can help me with accomplishing them.
-Give advice to newcomers about how to establish their network
-Helping people connect with people in others’ network who the person is a part of.
+1. Keep a record of my ensemble experiences
+1. Track Goals and the Contacts who can help me with accomplishing them.
+1. Give advice to newcomers about how to establish their network
+1. Helping people connect with people in others’ network who the person is a part of.
 ## Far
-Slack integration
+1. Slack integration
+
+***
