@@ -39,3 +39,9 @@
 1. Discovery
     1. Should be able to search for people to pair/mob with based on entered criteria, which default from preferences.
     1. Should be able to contact found persons without knowing their contact information.
+
+## Ubiquitous Language
+<dl>
+    <dt>Network</dt>
+    <dd>An associate among persons created by common membership on the site</dd>
+</dl>
