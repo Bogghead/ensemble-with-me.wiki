@@ -24,6 +24,12 @@
 
 ## Story Map
 
+1. Initialize Project
+    - [x] Create initial NextJS app.
+    - [x] Publish initial NextJS app to GitHub.
+    - [ ] Publish initial NextJS app to Firebase.
+    - [ ] Externalize config of app.
+    - [ ] Create test project in Firebase, complete with its own external config.
 1. Sign-Up
     1. Should allow registration with email/password.
 1. Update Profile
