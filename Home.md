@@ -28,7 +28,7 @@
     - [x] Create initial NextJS app.
     - [x] Publish initial NextJS app to GitHub.
     - [x] Bring -2 code over to initial app so the thing in GitHub works.
-    - [ ] Figure out how to get the GitHub Wiki stuff into IDEA
+    - [x] Figure out how to get the GitHub Wiki stuff into IDEA
         - [Possible Help](https://github.com/vsch/idea-multimarkdown/wiki/Adding-GitHub-Wiki-to-IntelliJ-Project)
     - [ ] Publish initial NextJS app to Firebase.
     - [ ] Externalize config of app.
