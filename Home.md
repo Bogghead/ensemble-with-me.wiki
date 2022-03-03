@@ -38,10 +38,14 @@
    - [X]  Bring -2 code over to initial app so the thing in GitHub works.
    - [X]  Figure out how to get the GitHub Wiki stuff into IDE
        [Possible Help](https://github.com/vsch/idea-multimarkdown/wiki/Adding-GitHub-Wiki-to-IntelliJ-Project)
-   - [ ]  Publish initial NextJS app to Firebase.
-   * The build is not generating a static index.html so that it can be published statically! 
-  - [ ]  Externalize config of app.
-  - [ ]  Create test project in Firebase, complete with its own external config.
+   - [X]  Publish initial NextJS app to Firebase.
+   - [X]  Create minimally viable landing page (to drive all sorts of things).
+   - [ ] &larr; Create registration MVP.
+   - [ ]  Externalize config of app to get …
+   - [ ]  Create & use custom Favicon.
+   - [ ]  Add a link to [Wikipedia mob programming page](https://en.wikipedia.org/wiki/Mob_programming) 
+          to the intro text.
+   - [ ]  Create test project in Firebase, complete with its own external config.
 2. Sign-Up
    1. Should allow registration with email/password.
 3. Update Profile
