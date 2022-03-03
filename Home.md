@@ -40,7 +40,7 @@
      [Possible Help](https://github.com/vsch/idea-multimarkdown/wiki/Adding-GitHub-Wiki-to-IntelliJ-Project)
    - [X]  Publish initial NextJS app to Firebase.
    - [X]  Create minimally viable landing page (to drive all sorts of things).
-   - [ ]  Create registration MVP.
+   - [ ]  &larr; Create registration MVP.
    - [ ]  Externalize config of app to get …
    - [ ]  Create & use custom Favicon.
    - [ ]  Add a link to [Wikipedia mob programming page](https://en.wikipedia.org/wiki/Mob_programming)
