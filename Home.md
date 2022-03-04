@@ -11,7 +11,7 @@
 
 1. Make it easy for people to find others to ensemble with
 
-> 1. Track contact information for each person
+> 1. Track contact information for each person.
 > 2. Track Experience Level With: Ensemble, TDD, Language, etc.
 > 3. Tool/Language preferences.
 > 4. Grant permission to make preferences available to the public or a “network”.
