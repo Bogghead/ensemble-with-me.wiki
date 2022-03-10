@@ -40,7 +40,8 @@
      [Possible Help](https://github.com/vsch/idea-multimarkdown/wiki/Adding-GitHub-Wiki-to-IntelliJ-Project)
    - [X]  Publish initial NextJS app to Firebase.
    - [X]  Create minimally viable landing page (to drive all sorts of things).
-   - [ ]  &larr; Enable registration using email & password.
+   - [ ]  &larr; Enable registration using email & password. 
+   - (proposed test user email="bullwinkle@mands.com", password="moose")
    - [ ]  Enable capturing preferences.
    - [ ]  Add the ability to enter credentials and verify same.
    - [ ]  Externalize config of app to get …
