@@ -41,7 +41,7 @@
    - [X]  Publish initial NextJS app to Firebase.
    - [X]  Create minimally viable landing page (to drive all sorts of things).
    - [ ]  &larr; Enable registration using email & password. 
-   - (proposed test user email="bullwinkle@mands.com", password="moose")
+   - (proposed test user email="bullwinkle@mands.com", password="moose2022")
    - [ ]  Enable capturing preferences.
    - [ ]  Add the ability to enter credentials and verify same.
    - [ ]  Externalize config of app to get …
