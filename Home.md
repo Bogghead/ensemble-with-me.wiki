@@ -43,6 +43,7 @@
    - [X]  Enable registration using email & password. 
    - (proposed test user email="bullwinkle@mands.com", password="moose2022")
    - [ ]  &larr; Enable capturing preferences.
+   - (user can say what language they want to ensemble on)
    - [ ]  Add the ability to enter credentials and verify same.
    - [ ]  Externalize config of app to get …
    - [ ]  Create & use custom Favicon.
