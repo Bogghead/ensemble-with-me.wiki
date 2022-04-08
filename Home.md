@@ -11,14 +11,22 @@
 
 1. Make it easy for people to find others to ensemble with
 
-> 1. Track contact information for each person.
+> 1. Visitors can immediately search for people to pair/ensemble with.
+> - Default language to Java
+> - Default location to something like the Browser identified time zone
+
+> 2. Track contact information for each person.
+>   - Handle
+>   - Location (Some Equivalent of UTC Offset)
 > 2. Track Experience Level With: Ensemble, TDD, Language, etc.
-> 3. Tool/Language preferences.
-> 4. Grant permission to make preferences available to the public or a “network”.
-> 5. Enable locating of other person by account/username.
+> 3. Tool preferences.
+> 4. Language preferences.
+> 5. Grant permission to make preferences available to the public or a “network”.
+> 6. Enable locating of other person by account/username.
 
 ### Near
 
+1. Slack integration for subscribers: [Invite User](https://api.slack.com/methods/admin.users.invite)
 1. Keep a record of my ensemble experiences
 2. Track Goals and the Contacts who can help me with accomplishing them.
 3. Give advice to newcomers about how to establish their network
@@ -26,7 +34,11 @@
 
 ### Far
 
-1. Slack integration
+1. Be able for system to know "That guy Eddie was supposed to be here by now but he didn't show"
+    - Be able to rate the pairing/ensemble experience by person:
+      - Dependability - Do they show?
+      - Language Competency Rating - How did you feel
+1. A browser plugin to notify of matches, etc.
 
 ---
 
@@ -65,3 +77,9 @@
 4. Discovery
    1. Should be able to search for people to pair/mob with based on entered criteria, which default from preferences.
    2. Should be able to contact found persons without knowing their contact information.
+
+# Personas
+
+# Non-Functional Requirements
+1. Store data in a format that is not time-zone-specific.
+2. Data is presented in the format of the current users location.
